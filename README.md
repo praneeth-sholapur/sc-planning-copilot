@@ -1,8 +1,6 @@
-# 🤖 NEO Robot · SC Planning Copilot
+# NEO Robot · SC Planning Copilot
 
 A live MRP and supply chain planning tool built for a 30-part humanoid robot BOM, simulating the planning challenges of a production ramp.
-
-**[Live Demo →](https://sc-planning-copilot.streamlit.app)**
 
 ---
 
