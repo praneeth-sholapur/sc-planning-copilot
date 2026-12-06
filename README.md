@@ -31,4 +31,6 @@ Set `ANTHROPIC_API_KEY` env var (or enter in sidebar) to enable the AI Copilot t
 
 ## Built by
 
-Praneeth Sholapur — Supply Chain Planner with 4+ years in SAP S/4HANA, MRP, NPI planning, and shortage management.
+Praneeth Sholapur — Data Engineer.
+
+The BOM, inventory, and supplier data in this repo are synthetic demo data.

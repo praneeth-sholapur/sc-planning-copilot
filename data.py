@@ -1,6 +1,8 @@
 import pandas as pd
 import numpy as np
 
+# Note: the BOM, inventory, and supplier data in this file are synthetic demo data.
+
 # ── NEO Robot BOM (30 parts) ──────────────────────────────────────────────────
 BOM_DATA = [
     # part_number, description, category, qty_per_unit, lead_time_wks, safety_stock, lot_size, unit_cost, supplier
